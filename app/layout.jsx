@@ -3,6 +3,7 @@ import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
 import { ConvexClientProvider } from "./ConvexClientProvider"
 import Header from "@/components/Header"
+import { ClerkProvider } from "@clerk/nextjs"
 
 
 export const metadata = {
@@ -17,12 +18,16 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={` bg-linear-to-br from-gray-950 via-zinc-900 to-stone-900 text-white`}>
         {/* header */}
-  <Header></Header>
-        <ConvexClientProvider>
+  
+  
+       
         <ThemeProvider attribute="class"
           defaultTheme="system"
           enableSystem
           disableTransitionOnChange>
+            <ClerkProvider>
+            <Header></Header>
+             <ConvexClientProvider>
           <main className="relative min-h-screen container mx-auto pt-40 md:pt-32">
             {/* glow */}
             <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
@@ -38,8 +43,10 @@ export default function RootLayout({
             </div></footer>
             
           </main>
-        </ThemeProvider>
+      
         </ConvexClientProvider>
+          </ClerkProvider>
+        </ThemeProvider>
       
       </body>
     </html>
