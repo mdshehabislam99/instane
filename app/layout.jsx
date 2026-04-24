@@ -1,13 +1,14 @@
 
-import Header from "@/components/Header"
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
+import { ConvexClientProvider } from "./ConvexClientProvider"
+import Header from "@/components/Header"
+
 
 export const metadata = {
   title: "Instane",
   description: "A powerful AI assistant for your daily tasks.",
 }
-
 
 export default function RootLayout({
   children,
@@ -16,7 +17,8 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={` bg-linear-to-br from-gray-950 via-zinc-900 to-stone-900 text-white`}>
         {/* header */}
-    <Header />
+  <Header></Header>
+        <ConvexClientProvider>
         <ThemeProvider attribute="class"
           defaultTheme="system"
           enableSystem
@@ -37,6 +39,7 @@ export default function RootLayout({
             
           </main>
         </ThemeProvider>
+        </ConvexClientProvider>
       
       </body>
     </html>

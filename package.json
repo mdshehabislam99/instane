@@ -11,9 +11,12 @@
     "format": "prettier --write \"**/*.{js,jsx}\""
   },
   "dependencies": {
+    "@auth/core": "^0.37.0",
     "@base-ui/react": "^1.4.0",
+    "@convex-dev/auth": "^0.0.91",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "convex": "^1.35.1",
     "date-fns": "^4.1.0",
     "embla-carousel-react": "^8.6.0",
     "lucide-react": "^1.8.0",

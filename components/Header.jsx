@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import React from 'react';
-
 const Header = () => {
+  
     return (
         <>
             <nav className='fixed top-0 left-0 right-0 backdrop-blur-xl z-20 '>
@@ -20,8 +20,12 @@ const Header = () => {
                     {/* search & Location - Desktop only */}
 
                     {/* Right side Action */}
+                    <div className='flex items-center space-x-4'>
+                     
+                    </div>
                 </div>
                 {/* mobile search & Location - Below Header */}
+                
             </nav>
             {/*model*/}
         </>
